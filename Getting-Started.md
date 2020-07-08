@@ -14,5 +14,5 @@ When you are ready to work on your first issue make sure to follow these steps:
 * Assign your self to the issue
 * Branch off the `dev` branch and name the new branch either bugfix/ or feature/ (depending on if its a bug or an enhancement) 
 * Fix the thing (it helps if you split work into smaller commits)
-* If you have any issues comment on the issue (or message someone directly if you're on slack/email (me)["mailto:jamesnelgar@gmail.com"])
+* If you have any issues comment on the issue (or message someone directly if you're on slack/email [me](mailto:jamesnelgar@gmail.com)
 * Make a pull request from your branch (which contains the fix) into `dev`. Add the issue that you fixed to the linked issues section of the pull request and any other useful info. 
