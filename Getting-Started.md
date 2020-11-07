@@ -7,6 +7,28 @@ Switch to the flutter master channel by running
 
 Once that's done clone this repo and make sure you are on the `dev` branch. Assuming all the above steps have been followed run the app (either on an emulator or your own device) and make sure everything works as expected. 
 
+# Documentation
+---
+We dont have online documentation ( on platforms like readthedocs ) YET , but we have offline documentation.
+Download dartdoc to generate html documentation from comments  
+```dart
+flutter pub global activate dartdoc
+```
+you can run `dartdoc` from  the project directory to generate the html files , after which you can manually open each file , but if you want a search function , you will have to install `dhttpd` like so 
+
+```dart
+flutter pub global activate dhttpd
+```
+Then use `dhttpd --path doc/api` ,  then go to `http://localhost:8080/` in your browser of choice 
+and it will show you the same html files , but now you can search 
+[Here is a gif ](https://slack-files.com/T011NB7E8R1-F01DHNGMN9E-5cbb708a33) where 
+
+- first use `dartdoc` to generate files 
+- then use `dhttpd --path doc/api`  to generate the server 
+- then I should have typed `http://localhost:8080/` in the browser but I skipped this in the gif 
+
+
+For effective ways to document check [their official page](https://dart.dev/guides/language/effective-dart/documentation)  
 
 # Development Philosophy 
 
