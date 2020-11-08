@@ -39,11 +39,11 @@ To be able to search use `dhttpd --path doc/api` in the project directory ( or g
 and it will show you the same html files , but now you can search 
 
 
-![Here is a gif ](https://i.ibb.co/Ttbsjgz/dartdoc.gif)  
+![Using dhttpd](https://i.ibb.co/BqQGbSb/dhttpd.gif)  
 Here is what I did in the above gif :
 - first use `dartdoc` to generate files 
 - then use `dhttpd --path doc/api`  to generate the server 
-- then I should have typed `http://localhost:8080/` in the browser but I skipped this in the gif 
+- then I typed `http://localhost:8080/` in the browser 
 
 
 For effective ways to document check [their official page](https://dart.dev/guides/language/effective-dart/documentation)  
