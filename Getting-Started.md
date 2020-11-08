@@ -21,8 +21,8 @@ flutter pub global activate dhttpd
 ```
 Then use `dhttpd --path doc/api` ,  then go to `http://localhost:8080/` in your browser of choice 
 and it will show you the same html files , but now you can search 
-[Here is a gif ](https://slack-files.com/T011NB7E8R1-F01DHNGMN9E-5cbb708a33) where 
-
+![Here is a gif ](https://slack-files.com/T011NB7E8R1-F01DHNGMN9E-5cbb708a33)  
+Here is what I did in words :
 - first use `dartdoc` to generate files 
 - then use `dhttpd --path doc/api`  to generate the server 
 - then I should have typed `http://localhost:8080/` in the browser but I skipped this in the gif 
