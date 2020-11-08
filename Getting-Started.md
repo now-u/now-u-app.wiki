@@ -10,18 +10,30 @@ Once that's done clone this repo and make sure you are on the `dev` branch. Assu
 # Documentation
 ---
 We dont have online documentation ( on platforms like readthedocs ) YET , but we have offline documentation.
-Download dartdoc to generate html documentation from comments  
+To access the documentation the hard way ( but without installing anything ) open project directory and go to `docs/api` there you will find a lot of folders which contain html pages about each function , class etc . You can open `index.html` then navigate through the links.
+![access documentation without installing anything](https://i.ibb.co/3kXZ7jq/dartdocexamplenowu.gif)
+
+But if you do want to be able to navigate by search inside the webpage then you have to install the following packages 
+- `dartdoc` (optional) : makes the documentation 
+Why is this useful ? Suppose you someone has committed some new documentation ( inside code )  but didn't remake the html files ( yes , to see changes to the documentation you have to remake it with `dartdoc` ) . If you have dart doc installed , you can remake the documentation for the codebase you currently have 
+- `dhttpd` (required) : Makes the html pages searchable 
+
+
+
+So how do you download `dartdoc` and `dhttpd` ?  Open cmd and type in these commands ( provided flutter is in your PATH ) 
 ```dart
 flutter pub global activate dartdoc
-```
-you can run `dartdoc` from  the project directory to generate the html files , after which you can manually open each file , but if you want a search function , you will have to install `dhttpd` like so 
-
-```dart
 flutter pub global activate dhttpd
 ```
-Then use `dhttpd --path doc/api` ,  then go to `http://localhost:8080/` in your browser of choice 
+
+you can run `dartdoc` from  the project directory to generate the html files , after which you can manually open each file , but if you want a search function , you will have to install `dhttpd` like so 
+In the following gif I delete the `doc` directory and recreate it again with `dartdoc` command 
+![using dartdoc](https://i.ibb.co/9HtLw4N/using-dartdoc.gif)
+
+
+To be able to search use `dhttpd --path doc/api` in the project directory ( or go to api folder and then just do `dhttpd` ),  then go to `http://localhost:8080/` in your browser of choice 
 and it will show you the same html files , but now you can search 
-![Here is a gif ](https://slack-files.com/T011NB7E8R1-F01DHNGMN9E-5cbb708a33)  
+![Here is a gif ](https://i.ibb.co/Ttbsjgz/dartdoc.gif)  
 Here is what I did in words :
 - first use `dartdoc` to generate files 
 - then use `dhttpd --path doc/api`  to generate the server 
