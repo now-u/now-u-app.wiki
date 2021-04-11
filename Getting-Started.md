@@ -8,8 +8,9 @@ Once that's done clone this repo and make sure you are on the `dev` branch. Assu
 
 # Documentation
 ---
-We dont have online documentation ( on platforms like readthedocs ) YET , but we have offline documentation.
-To access the documentation the hard way ( but without installing anything ) open project directory and go to `docs/api` there you will find a lot of folders which contain html pages about each function , class etc . You can open `index.html` then navigate through the links.
+The current documentation for the `dev` branch can be accessed [here](https://now-u.github.io/now-u-app/doc/api/).
+
+To access the documentation the hard way ( but without installing anything ) open project directory and go to `docs/api` there you will find a lot of folders that contain html pages about each function , class etc . You can open `index.html` then navigate through the links.
 
 
 ![access documentation without installing anything](https://i.ibb.co/3kXZ7jq/dartdocexamplenowu.gif)
