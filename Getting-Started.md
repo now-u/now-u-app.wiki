@@ -2,8 +2,7 @@
 
 First things first - get flutter installed: https://flutter.dev/docs/get-started/install
 
-Switch to the flutter master channel by running
-`flutter channel master`
+We are using flutter version `2.0.1` (latest stable release) and are on the `stable` channel.
 
 Once that's done clone this repo and make sure you are on the `dev` branch. Assuming all the above steps have been followed run the app (either on an emulator or your own device) and make sure everything works as expected. 
 
